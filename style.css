@@ -1,0 +1,17 @@
+#spellArea {
+    padding: 20px;
+    border-radius: 10px;
+    transition: background-color 0.5s ease;
+}
+
+button {
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+#spellResult {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
